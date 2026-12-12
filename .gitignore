@@ -1,0 +1,29 @@
+## Everything an environment generates is ignored,
+## only the files that define the environment are tracked.
+
+/django-dev/*
+/drupal-dev/*
+/joomla-dev/*
+/lamp-dev/*
+/laravel-dev/*
+/wordpress-dev/*
+/victoriametrics-lab/*
+
+!django-dev/Dockerfile
+!django-dev/project.sh
+!django-dev/README.md
+!drupal-dev/Dockerfile
+!drupal-dev/project.sh
+!drupal-dev/README.md
+!joomla-dev/project.sh
+!joomla-dev/README.md
+!lamp-dev/Dockerfile
+!lamp-dev/project.sh
+!lamp-dev/README.md
+!laravel-dev/Dockerfile
+!laravel-dev/project.sh
+!laravel-dev/README.md
+!wordpress-dev/project.sh
+!wordpress-dev/README.md
+!victoriametrics-lab/project.sh
+!victoriametrics-lab/README.md
