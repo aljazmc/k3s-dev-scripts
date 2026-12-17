@@ -419,7 +419,7 @@ install() {
         ## composer create-project needs an empty directory
         rm -rf drupal
         run drupal/drupal composer create-project \
-            --no-install --no-interaction drupal/recommended-project drupal 11.5.0
+            --no-install --no-interaction drupal/recommended-project drupal 11.5.1
         cp -a drupal/. .
         rm -rf drupal
 
@@ -427,10 +427,10 @@ install() {
 
         ## the project asks for any ^11.5 of these
         run drupal/drupal composer require --no-update \
-            drupal/core-composer-scaffold:11.5.0 \
-            drupal/core-project-message:11.5.0 \
-            drupal/core-recipe-unpack:11.5.0 \
-            drupal/core-recommended:11.5.0
+            drupal/core-composer-scaffold:11.5.1 \
+            drupal/core-project-message:11.5.1 \
+            drupal/core-recipe-unpack:11.5.1 \
+            drupal/core-recommended:11.5.1
         ## Drush 13 needs Drupal 11; move to Drupal 12 together with Drush 15, once it is stable
         run drupal/drupal composer require drush/drush:13.8.1
         run drupal/drupal composer config \

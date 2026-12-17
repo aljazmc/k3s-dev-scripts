@@ -9,7 +9,7 @@ PROJECT_UID=$(id -u)
 PROJECT_GID=$(id -g)
 CLUSTER=k3s-dev ## the container with k3s, shared by all environments
 K3S_VERSION=v1.37.4-k3s1
-PHP_VERSION=8.6.0
+PHP_VERSION=8.6.1
 
 ## Functions: the cluster, the same in every environment
 
@@ -573,7 +573,7 @@ EOF
 EOF
 
         composer require --dev \
-            phpunit/phpunit:13.5.2 \
+            phpunit/phpunit:13.5.4 \
             spatie/phpunit-watcher:1.25.0 \
             squizlabs/php_codesniffer:4.0.4
 

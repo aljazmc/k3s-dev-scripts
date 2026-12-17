@@ -9,7 +9,7 @@ PROJECT_UID=$(id -u)
 PROJECT_GID=$(id -g)
 CLUSTER=k3s-dev ## the container with k3s, shared by all environments
 K3S_VERSION=v1.37.4-k3s1
-PHP_VERSION=8.6.0
+PHP_VERSION=8.6.1
 WORDPRESS_VERSION=7.2.0
 WPCLI_VERSION=3.0.1
 YARN_VERSION=4.19.0
@@ -611,7 +611,7 @@ install() {
             wp-coding-standards/wpcs:3.4.1 \
             sirbrillig/phpcs-variable-analysis:3.0.0 \
             phpcompatibility/phpcompatibility-wp:2.1.8 \
-            phpunit/phpunit:13.5.2 \
+            phpunit/phpunit:13.5.4 \
             spatie/phpunit-watcher:1.25.0
         cp vendor/wp-coding-standards/wpcs/phpcs.xml.dist.sample phpcs.xml
 
