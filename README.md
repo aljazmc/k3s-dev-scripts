@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![k3s](https://img.shields.io/badge/k3s-in%20Docker-ffc61c?logo=k3s&logoColor=white)](https://k3s.io/)
-[![Environments](https://img.shields.io/badge/environments-6-0a7bbb)](#environments)
+[![Environments](https://img.shields.io/badge/environments-7-0a7bbb)](#environments)
 [![Conventional Commits](https://img.shields.io/badge/Conventional%20Commits-1.0.0-fe5196?logo=conventionalcommits&logoColor=white)](CONTRIBUTING.md#commits)
 
 **Web development environments in Kubernetes, one command each.** Pick Django,
