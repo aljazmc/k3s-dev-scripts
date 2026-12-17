@@ -10,7 +10,7 @@ It is the counterpart of [docker-lab-scripts/victoriametrics-lab](https://github
 ./project.sh start     # start the monitoring
 ./project.sh traffic   # request the sites for a few minutes, to have something to look at
 ./project.sh kubectl   # run kubectl in the namespace of the monitoring
-./project.sh clean     # remove everything from the cluster, and all files here; asks first, unless called with --force
+./project.sh clean     # remove everything from the cluster, and all files here
 ```
 
 `<name>` is the name of the directory that contains `project.sh`, e.g. `victoriametrics-lab` (`PROJECT_NAME` in `project.sh`). It is also the namespace in the cluster and the host name.

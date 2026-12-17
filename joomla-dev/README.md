@@ -12,7 +12,7 @@ It is the counterpart of [docker-dev-scripts/joomla-dev](https://github.com/alja
 ./project.sh autoload   # regenerate the optimized Composer autoloader
 ./project.sh phpunit    # run the tests in tests/
 ./project.sh kubectl    # run kubectl in the namespace of this environment
-./project.sh clean      # remove everything from the cluster, and all files here; asks first, unless called with --force
+./project.sh clean      # remove everything from the cluster, and all files here
 ```
 
 `<name>` is the name of the directory that contains `project.sh`, e.g. `joomla-dev` (`PROJECT_NAME` in `project.sh`). It is also the namespace in the cluster and the host name.

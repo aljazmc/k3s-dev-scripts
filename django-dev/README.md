@@ -11,7 +11,7 @@ It is the counterpart of [docker-dev-scripts/django-dev](https://github.com/alja
 ./project.sh manage    # run manage.py, such as ./project.sh manage startapp blog
 ./project.sh pip       # run pip in the virtual environment
 ./project.sh kubectl   # run kubectl in the namespace of this environment
-./project.sh clean     # remove everything from the cluster, and all files here; asks first, unless called with --force
+./project.sh clean     # remove everything from the cluster, and all files here
 ```
 
 `<name>` is the name of the directory that contains `project.sh`, e.g. `django-dev` (`PROJECT_NAME` in `project.sh`). It is also the namespace in the cluster and the host name.

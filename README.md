@@ -81,8 +81,8 @@ Run the commands in the directory of the environment.
 > [!CAUTION]
 > `./project.sh clean` removes **your own files and databases too**: everything in
 > the directory of the environment except `project.sh`, `Dockerfile` and `README.md`,
-> and its namespace in the cluster. It lists the files and asks first, unless you add
-> `--force`. The last `clean` removes the cluster as well.
+> and its namespace in the cluster. It doesn't ask first. The last `clean` removes
+> the cluster as well.
 
 ### Several at once
 
@@ -213,7 +213,6 @@ docker logs k3s-dev
 | A pod is `Evicted` or `Pending` | Less than 1 GB of disk space is left. Free some and wait a few minutes. |
 | `404 page not found` | There is no site with that host name. Check it with `./project.sh kubectl get ingress`. |
 | The name `….localhost` is not found | Some programs don't know such names, though browsers and curl do. Add the name to `/etc/hosts` after `127.0.0.1`. |
-| `Nothing removed: run ./project.sh clean --force` | Without a terminal, `clean` can't ask you. `--force` removes everything without asking. |
 
 To remove everything, even if the scripts can't: `docker rm -fv k3s-dev && docker
 volume rm k3s-dev`. This deletes the databases of all environments, but not the files

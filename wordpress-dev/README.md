@@ -15,7 +15,7 @@ It is the counterpart of [docker-dev-scripts/wordpress-dev](https://github.com/a
 ./project.sh watch      # run the tests again whenever a file changes
 ./project.sh yarn       # run Yarn
 ./project.sh kubectl    # run kubectl in the namespace of this environment
-./project.sh clean      # remove everything from the cluster, and all files here; asks first, unless called with --force
+./project.sh clean      # remove everything from the cluster, and all files here
 ```
 
 `<name>` is the name of the directory that contains `project.sh`, e.g. `wordpress-dev` (`PROJECT_NAME` in `project.sh`). It is also the namespace in the cluster and the host name.

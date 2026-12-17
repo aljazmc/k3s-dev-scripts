@@ -11,7 +11,7 @@ It is the counterpart of [docker-dev-scripts/drupal-dev](https://github.com/alja
 ./project.sh composer   # run Composer
 ./project.sh drush      # run Drush
 ./project.sh kubectl    # run kubectl in the namespace of this environment
-./project.sh clean      # remove everything from the cluster, and all files here; asks first, unless called with --force
+./project.sh clean      # remove everything from the cluster, and all files here
 ```
 
 `<name>` is the name of the directory that contains `project.sh`, e.g. `drupal-dev` (`PROJECT_NAME` in `project.sh`). It is also the namespace in the cluster and the host name.
