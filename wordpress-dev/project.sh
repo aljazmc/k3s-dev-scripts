@@ -357,7 +357,7 @@ spec:
                   volumeMounts:
                       - { name: project, mountPath: /app }
                 - name: node
-                  image: aljazmc/node-alpine:26.13.1
+                  image: aljazmc/node-alpine:26.15.0
                   command: [ sleep, infinity ]
                   workingDir: /app
                   env:
