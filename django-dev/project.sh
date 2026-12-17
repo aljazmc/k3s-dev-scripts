@@ -8,7 +8,7 @@ PROJECT_NAME=$(basename "$PWD") ## PROJECT_NAME = parent directory, also the nam
 PROJECT_UID=$(id -u)
 PROJECT_GID=$(id -g)
 CLUSTER=k3s-dev ## the container with k3s, shared by all environments
-K3S_VERSION=v1.37.3-k3s1
+K3S_VERSION=v1.37.4-k3s1
 
 ## Functions: the cluster, the same in every environment
 
@@ -407,7 +407,7 @@ EOF
 
     run django/django sh -c " \
         [ -d .venv ] || python3 -m venv .venv \
-        && pip install pip==26.3 \
+        && pip install pip==26.3.1 \
         && pip install -r requirements.txt"
 
     if [[ ! -f manage.py ]]; then

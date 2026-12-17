@@ -1,4 +1,4 @@
-FROM drupal:11.5.0-php8.5-apache-trixie
+FROM drupal:11.5.1-php8.5-apache-trixie
 
 SHELL ["/bin/bash", "-euxo", "pipefail", "-c"]
 
