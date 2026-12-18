@@ -30,9 +30,9 @@ On the first run (no `composer.json` yet) `./project.sh start` generates:
 - a Composer-managed project from `drupal/recommended-project`, with [Drush](https://www.drush.org) and [Coder](https://www.drupal.org/project/coder) (PHP_CodeSniffer rules for Drupal)
 - `phpcs.xml` for `web/modules/custom` and `web/themes/custom`
 
-On later runs it runs `composer install` instead. Once the database is ready, and if it is empty, Drush installs the standard profile.
+On subsequent runs it runs `composer install` instead. Once the database is ready, and if it is empty, Drush installs the standard profile.
 
-Existing files are not overwritten, so you can develop your own project in their place.
+Existing files are never overwritten, so the example can be replaced with your own project.
 
 ## Commands
 

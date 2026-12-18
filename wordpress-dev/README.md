@@ -34,9 +34,9 @@ On the first run (no `src/` yet) `./project.sh start`:
 2. runs `yarn init` (and removes the `README.md`, `.git`, `.editorconfig` and `.gitattributes` it would add, if they did not exist before)
 3. writes `composer.json` and `phpunit.xml`, and installs PHP_CodeSniffer with the [WordPress coding standards](https://github.com/WordPress/WordPress-Coding-Standards), PHPCompatibilityWP, VariableAnalysis, PHPUnit and PHPUnit Watcher. `phpcs.xml` is copied from the WPCS sample.
 
-On later runs it runs `composer install` and `yarn install` instead. Meanwhile the official `wordpress` image copies WordPress into this directory, and WP-CLI installs it once the database is ready.
+On subsequent runs it runs `composer install` and `yarn install` instead. Meanwhile the official `wordpress` image copies WordPress into this directory, and WP-CLI installs it once the database is ready.
 
-Existing files are not overwritten, so you can develop your own project in their place.
+Existing files are never overwritten, so the example can be replaced with your own project.
 
 ## Commands
 

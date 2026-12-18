@@ -33,7 +33,7 @@ On the first run `./project.sh start`:
 2. generates `composer.json` with PHPUnit and PHP_CodeSniffer, `phpunit.xml` and `phpcs.xml` (PSR-12) for your code in `src/` and `tests/`
 3. waits until the official `joomla` image has copied Joomla into this directory and installed it, once the database is ready
 
-Existing files are not overwritten, so you can develop your own project in their place.
+Existing files are never overwritten, so the example can be replaced with your own project.
 
 ## Commands
 

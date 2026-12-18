@@ -33,7 +33,7 @@ If port 80 is taken, choose another one for the cluster with `HTTP_PORT=8000 ./p
 
 `runserver` starts once Django is installed and the database is ready, and restarts when you change a file.
 
-Existing files are not overwritten, so you can develop your own project in their place.
+Existing files are never overwritten, so the example can be replaced with your own project.
 
 ## Commands
 

@@ -28,13 +28,13 @@ If port 80 is taken, choose another one for the cluster with `HTTP_PORT=8000 ./p
 
 On the first run (no `composer.json` yet) `./project.sh start` generates a small PHP project:
 
-- `public/index.php`: the document root. It connects to the database with PDO and greets with `src/Hello.php`.
+- `public/index.php`: the document root. It connects to the database with PDO and displays the greeting from `src/Hello.php`.
 - `src/Hello.php`: autoloaded under the `App\` namespace, tested in `tests/HelloTest.php` (`Tests\` namespace)
 - `composer.json` with PHPUnit, PHPUnit Watcher and PHP_CodeSniffer, `phpunit.xml`, `phpcs.xml` (PSR-12) and `phpunit-watcher.yml`
 
-On later runs it runs `composer install` instead. It then runs the tests.
+On subsequent runs it runs `composer install` instead. It then runs the tests.
 
-Existing files are not overwritten, so you can develop your own project in their place.
+Existing files are never overwritten, so the example can be replaced with your own project.
 
 ## Commands
 
